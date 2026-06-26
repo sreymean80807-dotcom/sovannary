@@ -533,3 +533,31 @@
             background: white;
             border-radius: 12px;
           
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            padding: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            animation: slideIn 0.3s ease-out;
+        }
+        @keyframes slideIn {
+            from { transform: translateX(100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <div class="layout">
+        <!-- Admin dashboard content would go here -->
+        <p>Admin Dashboard</p>
+    </div>
+    
+    <!-- Vercel Web Analytics -->
+    <script>
+      window.va = window.va || function () { 
+        (window.vaq = window.vaq || []).push(arguments); 
+      };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
